@@ -1,20 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# BUYTUK ACADMU
 
-# Run and deploy your AI Studio app
+مرحباً بك في مشروع BUYTUK ACADMU.
 
-This contains everything you need to run your app locally.
+## تشغيل المشروع محلياً
 
-View your app in AI Studio: https://ai.studio/apps/a2b7c2be-451b-4450-abaf-e6a547310279
+### المتطلبات الأساسية
+- Node.js
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
+### الطريقة
+1. تثبيت الحزم:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. تشغيل التطبيق:
    `npm run dev`
+
+### ملاحظات
+- تأكد من ملف `.env` إذا كان موجوداً.
+- الواجهة الرئيسية موجودة في `edu-platform` و `src`.
+
+---
+
+## وصف المشروع
+هذا المشروع هو منصة تعليمية متكاملة مع دعم مدير النظام لتحديث بيانات البنك، أرقام الدفع، الإعدادات العامة، والدولة المحلية (مصر).
+
+## ملفات مهمة
+- `edu-platform/src/components/AdminSettingsPanel.tsx`
+- `edu-platform/src/lib/systemSettings.ts`
+- `FINAL_SUMMARY.md`
+- `SYSTEM_SETTINGS_GUIDE.md`
+- `QUICK_START_ADMIN.md`
+- `DEVELOPER_API.md`
+
