@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Tajawal", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+body {
+  font-family: "Tajawal", sans-serif;
+  background-color: #f8fafc;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Global Class-Based Dark Mode Overrides */
+html.dark body {
+  background-color: #0b0f19 !important; /* Premium rich deep slate background */
+  color: #f1f5f9;
+}
+
+/* Redefines white cards automatically to a beautiful slate-900 look */
+html.dark .bg-white {
+  background-color: #111827 !important; /* rich charcoal-900 */
+}
+
+/* Redefines soft off-whites / subtle headers */
+html.dark .bg-slate-50,
+html.dark .bg-[#f8fafc],
+html.dark .bg-slate-50\/50,
+html.dark .bg-slate-50\/90 {
+  background-color: #1f2937 !important; /* slate-800 */
+}
+
+/* Sticky headers should remain glassmorphic but dark */
+html.dark header {
+  background-color: rgba(17, 24, 39, 0.9) !important;
+  border-color: #374151 !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Table rows, hover lists and interactive sections */
+html.dark .bg-slate-100 {
+  background-color: #374151 !important; /* slate-700 */
+}
+
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-slate-100:hover,
+html.dark .hover\:bg-teal-50\/50:hover {
+  background-color: #1f2937 !important;
+}
+
+/* Border overrides */
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-gray-100,
+html.dark .border-gray-200 {
+  border-color: #2e3748 !important; /* deep slate border */
+}
+
+/* Text elements automatically configured for excellent contrast */
+html.dark .text-gray-900,
+html.dark .text-slate-900,
+html.dark .text-slate-800 {
+  color: #f8fafc !important; /* high-contrast white */
+}
+
+html.dark .text-gray-800,
+html.dark .text-slate-700,
+html.dark .text-gray-700,
+html.dark .text-slate-600 {
+  color: #e2e8f0 !important; /* soft white-slate */
+}
+
+html.dark .text-gray-650,
+html.dark .text-slate-500,
+html.dark .text-gray-500 {
+  color: #94a3b8 !important; /* smooth slate-400 */
+}
+
+html.dark .text-gray-400,
+html.dark .text-slate-400 {
+  color: #64748b !important;
+}
+
+/* Standard Inputs, Select containers, and Textareas */
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+  color: #f8fafc !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748b !important;
+}
+
+/* Modals & Popovers context matching */
+html.dark .shadow-xl,
+html.dark .shadow-2xl {
+  background-color: #111827 !important;
+  border-color: #374151 !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Specific elements to stay soft-toned */
+html.dark .border-teal-100,
+html.dark .bg-teal-50\/50 {
+  border-color: #115e59 !important;
+  background-color: rgba(13, 148, 136, 0.1) !important;
+}
+
+html.dark .text-teal-900 {
+  color: #99f6e4 !important;
+}

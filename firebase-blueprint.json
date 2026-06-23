@@ -1,0 +1,46 @@
+{
+  "entities": {
+    "AiCachedResponse": {
+      "title": "AI Cached Response",
+      "description": "Caches Gemini responses to avoid redundant API calls and save quota",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier of the cache record"
+        },
+        "type": {
+          "type": "string",
+          "description": "Type of cached response: 'chat' or 'exam'"
+        },
+        "cacheKey": {
+          "type": "string",
+          "description": "Normalized key representing the text or image query"
+        },
+        "originalStudentName": {
+          "type": "string",
+          "description": "The name of the student who originally triggered the query"
+        },
+        "subject": {
+          "type": "string",
+          "description": "The course subject for the query"
+        },
+        "response": {
+          "type": "string",
+          "description": "The Gemini-generated response text or serialized JSON object for exams"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Timestamp of custom generation"
+        }
+      },
+      "required": ["id", "type", "cacheKey", "response", "createdAt"]
+    }
+  },
+  "firestore": {
+    "ai_cached_responses/{id}": {
+      "schema": "AiCachedResponse",
+      "description": "Cache entries for smart teacher chats and generated academic exams"
+    }
+  }
+}

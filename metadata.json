@@ -1,0 +1,6 @@
+{
+  "name": "منصة إدارة المدارس والتعليم الذكي",
+  "description": "منصة تعليمية متكاملة لإدارة المدارس والطلاب والمعلمين وأولياء الأمور بالذكاء الاصطناعي والدفع الإلكتروني والتقارير التفاعلية",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
